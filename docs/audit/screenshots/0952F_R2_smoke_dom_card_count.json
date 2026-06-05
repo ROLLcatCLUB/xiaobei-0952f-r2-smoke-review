@@ -1,0 +1,36 @@
+{
+  "stateCardCount": 12,
+  "buttonUniqueCardCount": 12,
+  "buttonCards": [
+    "next_refinement",
+    "xiaobei_self_check",
+    "risks_adjustments",
+    "evaluation_design",
+    "board_screen_design",
+    "student_activities",
+    "teacher_questions",
+    "classroom_flow",
+    "qinglv_color_rule",
+    "key_difficult_points",
+    "teaching_objectives",
+    "topic_understanding"
+  ],
+  "titles": [
+    "课题理解",
+    "教学目标",
+    "重难点",
+    "青绿设色规律",
+    "课堂流程",
+    "教师关键提问",
+    "学生活动",
+    "板书 / 大屏设计",
+    "评价方式",
+    "风险与调整",
+    "小备自查",
+    "下一步精修建议"
+  ],
+  "visibleTitles": [],
+  "visibleTitleCount": 0,
+  "componentGridExists": true,
+  "componentGridTextSample": "候选修改组件\n活动二候选\n等待开始\n\n当前还没有选择备课任务。你可以从左侧告诉小备课题、年级和类型，小备会先生成候选，确认前不会进入最终成果包。\n\n课题\n等待老师输入\n年级\n等待老师输入\n类型\n可选择单课、大单元或学期规划\n候选状态\n尚未生成\n新建大单元\n查看目录\n做学期规划\n可能影响\n任务选择组件\n等待课题后同步\n学生任务单\n等待候选确认后生成\n成果包预览\n等待候选确认后同步\n成果包状态\n2项已进入预览 · 2项待最终确认 · 暂不能生成最终成果包\n展开成果包详情"
+}

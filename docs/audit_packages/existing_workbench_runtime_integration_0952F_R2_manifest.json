@@ -1,0 +1,32 @@
+{
+  "package": "existing_workbench_runtime_integration_0952F_R2.zip",
+  "stage_id": "0952F_R2_EXISTING_WORKBENCH_RUNTIME_INTEGRATION_SMOKE",
+  "stage_type": "browser_smoke_only",
+  "final_status": "HOLD_COMPONENT_GRID_VISIBLE_CARD_INJECTION",
+  "recommended_next_stage": "0952F_R2_R1_EXISTING_WORKBENCH_COMPONENT_GRID_VISIBLE_INJECTION_FIX",
+  "entries": [
+    "docs/audit/existing_workbench_runtime_integration_0952F_R2_smoke_report.md",
+    "docs/audit/existing_workbench_runtime_integration_0952F_R2_smoke_result.json",
+    "docs/audit/existing_workbench_runtime_integration_0952F_R2_smoke_checklist.json",
+    "docs/audit/screenshots/0952F_R2_existing_workbench_runtime_integration_smoke.png",
+    "docs/audit/screenshots/0952F_R2_smoke_browser_evidence.json",
+    "docs/audit/screenshots/0952F_R2_smoke_dom_card_count.json",
+    "docs/audit/screenshots/0952F_R2_smoke_dom_after_expand.json",
+    "docs/audit/screenshots/0952F_R2_existing_workbench_runtime_integration_after_expand.png",
+    "scripts/validate_existing_workbench_runtime_integration_0952F_R2.py",
+    "docs/audit_packages/existing_workbench_runtime_integration_0952F_R2_manifest.json"
+  ],
+  "forbidden_or_not_included": [
+    "frontend/workbench/index.html",
+    "frontend/workbench/agent_output_to_existing_workbench_adapter_0952F_R1.js",
+    "frontend/workbench/fixtures/agent_output_existing_workbench_fixture_0952F_R1.js",
+    "backend/**",
+    "provider/**",
+    "memory/**",
+    "endpoint/**",
+    "server_deploy_files",
+    ".env",
+    "tokens",
+    "secrets"
+  ]
+}
